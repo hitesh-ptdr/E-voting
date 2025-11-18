@@ -1,0 +1,78 @@
+:root{
+  --navy:#0f172a;
+  --muted:#6b7280;
+  --primary:#2563eb;
+}
+
+/* Navbar */
+nav .nav-link { color:#cbd5e1; text-decoration:none; padding:8px 12px; border-radius:8px; }
+nav .nav-link.active { background: rgba(255,255,255,0.06); color:#fff; }
+
+/* Global card */
+.card { background: #fff; padding: 18px; border-radius: 12px; box-shadow: 0 8px 24px rgba(2,6,23,0.06); border: 1px solid #e6eef6; }
+
+/* Elections page styles */
+.e-page-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; }
+.e-title { font-size:28px; margin:0; color:var(--navy); }
+.e-sub { color:var(--muted); margin:4px 0 0; }
+
+/* grid */
+.grid { display:grid; gap:12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+
+/* election card */
+.e-card { display:flex; justify-content:space-between; gap:12px; padding:18px; border-radius:12px; background: linear-gradient(180deg,#ffffff,#fbfdff); border:1px solid #eef7ff; align-items:center; }
+.e-card-title { margin:0; font-size:18px; color:var(--navy); font-weight:800; }
+.e-card-desc { color:#475569; margin-top:8px; max-height:42px; overflow:hidden; text-overflow:ellipsis; }
+.e-meta { margin-top:10px; color:var(--muted); font-size:13px; display:flex; gap:12px; }
+
+/* right side */
+.e-right { display:flex; flex-direction:column; align-items:flex-end; gap:8px; }
+
+/* status pill */
+.status { padding:6px 10px; border-radius:999px; font-weight:700; font-size:12px; }
+.status.upcoming { background:#fff7ed; color:#b45309; }
+.status.ongoing  { background:#ecfdf5; color:#047857; }
+.status.closed   { background:#fff1f2; color:#991b1b; }
+
+/* detail page */
+.detail-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.d-title { margin:0; font-size:26px; color:var(--navy); }
+.d-sub { color:var(--muted); margin-top:6px; }
+.d-created { color:var(--muted); font-size:13px; }
+.d-status { margin-top:8px; padding:6px 10px; border-radius:999px; font-weight:700; }
+.d-status.ongoing { background:#ecfdf5; color:#047857; }
+.d-status.closed { background:#fff1f2; color:#991b1b; }
+.d-status.upcoming { background:#fff7ed; color:#b45309; }
+
+.detail-card .d-desc { color:#475569; }
+
+/* info blocks */
+.d-grid { display:grid; gap:10px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top:12px; }
+.info-block { padding:12px; border-radius:10px; background:#fbfdff; border:1px solid #eef6fb; }
+.info-block .label { color:var(--muted); font-size:12px; }
+.info-block .value { font-weight:700; margin-top:6px; }
+
+/* login page */
+.login-wrap { display:flex; justify-content:center; padding:24px 0; }
+.login-card { width:100%; max-width:520px; padding:28px; background: linear-gradient(180deg,#ffffff,#f9fbff); border:1px solid #e8eefb; }
+.login-title { margin:0; font-size:22px; color:var(--navy); }
+.login-sub { color:var(--muted); margin-top:6px; }
+.label { display:block; margin-top:12px; color:var(--muted); font-size:13px; }
+.input { width:100%; padding:10px 12px; border-radius:10px; border:1px solid #e6eef6; margin-top:6px; background:#fff; }
+
+/* vote page */
+.vote-header { margin-bottom:12px; }
+.v-title { margin:0; font-size:24px; color:var(--navy); }
+.vote-list { padding:16px; }
+.party-row { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:12px; border-radius:10px; border:1px solid #eef7fb; margin-bottom:10px; background:#fff; }
+.party-name { font-weight:800; }
+
+/* buttons */
+.btn { padding:8px 12px; border-radius:10px; font-weight:700; border:none; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; }
+.btn.primary { background: linear-gradient(90deg,var(--primary),#1d4ed8); color:#fff; box-shadow: 0 8px 18px rgba(37,99,235,0.12); }
+.btn.ghost { background:transparent; color:var(--primary); border:1px solid rgba(37,99,235,0.12); }
+.btn.small { padding:6px 10px; font-size:13px; border-radius:8px; }
+
+/* small helpers */
+.small { font-size:13px; color:var(--muted); }
+.error { color:#b91c1c; margin-top:8px; }
